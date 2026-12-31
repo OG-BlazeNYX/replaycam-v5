@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.blazenyx.replaycam.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["GameRendererMixin", "LevelMixin", "EntityRenderDispatcherMixin", "KeyboardInputMixin", "PlayerSkinMixin", "AvatarMixin", "SoundEngineMixin", "WalkAnimationMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

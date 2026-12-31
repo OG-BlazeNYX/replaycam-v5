@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "replaycam",
+  "version": "${version}",
+  "name": "ReplayCam",
+  "environment": "client",
+  "mixins": ["replaycam.mixins.json"],
+  "entrypoints": { "client": ["dev.blazenyx.replaycam.ReplayCamClient"] },
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}
